@@ -19,7 +19,7 @@ datos = pd.DataFrame(
     {"Ventas": [4, 7, 2, 5, 6]},
     index=["Lun", "Mar", "Mié", "Jue", "Vie"],
 )
-st.bar_chart(datos * multiplicador)
+st.bar_chart(datos * multiplicador, sort=False)  # respeta el orden Lun→Vie
 
 # 3. Mapa con mi lugar favorito
 st.header("3. Mi lugar favorito")
